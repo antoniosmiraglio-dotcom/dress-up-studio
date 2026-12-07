@@ -323,7 +323,9 @@ function endTileDrag(e) {
   if (!p.inside) return;
   const [, , w, h] = d.box;
   const l = { uid: newUid(), id: d.it.id, x: p.x - w / 2, y: p.y - h / 2, w, h };
+  const replaced = replaceSameKind(d.it);
   state.layers.push(l);
+  if (replaced) toast('Vestito sostituito ✨', 1400);
   selectedUid = l.uid;
   saveState();
   renderStage(l.uid);
@@ -332,6 +334,19 @@ function endTileDrag(e) {
 }
 window.addEventListener('pointerup', endTileDrag);
 window.addEventListener('pointercancel', endTileDrag);
+
+// Un vestito nuovo prende il posto di quello dello stesso tipo:
+// abito/completo sostituisce abito, top e gonna/pantaloni (e le scarpe se le ha gia' disegnate);
+// top o gonna/pantaloni sostituiscono quello uguale e l'abito; scarpe, cappelli e borse quelli uguali.
+function replaceSameKind(it) {
+  const remove = new Set([it.cat]);
+  if (it.cat === 'abito') { remove.add('top'); remove.add('sotto'); }
+  if (it.cat === 'top' || it.cat === 'sotto') remove.add('abito');
+  for (const c of it.covers || []) remove.add(c);
+  const before = state.layers.length;
+  state.layers = state.layers.filter(l => !remove.has(items.get(l.id)?.cat));
+  return state.layers.length < before;
+}
 
 // ------------------------------------------------------------------ schede e griglia
 function renderTabs() {

@@ -478,5 +478,173 @@
    374.5,
    834.9
   ]
+ },
+ {
+  "id": "abito-f4-01",
+  "cat": "abito",
+  "name": "Abito turchese a fiori",
+  "src": "assets/clothes/fogli/f4-01.webp",
+  "box": [
+   203.0,
+   300,
+   460.1,
+   706.6
+  ]
+ },
+ {
+  "id": "abito-f4-02",
+  "cat": "abito",
+  "name": "Top limoni e shorts corallo",
+  "src": "assets/clothes/fogli/f4-02.webp",
+  "box": [
+   280.6,
+   296,
+   304.8,
+   487.2
+  ]
+ },
+ {
+  "id": "scarpe-f4-02-scarpe",
+  "cat": "scarpe",
+  "name": "Sandali gialli",
+  "src": "assets/clothes/fogli/f4-02-scarpe.webp",
+  "box": [
+   340.6,
+   1080.0,
+   184.8,
+   72.0
+  ]
+ },
+ {
+  "id": "abito-f4-03",
+  "cat": "abito",
+  "name": "Abito lungo verde menta",
+  "src": "assets/clothes/fogli/f4-03.webp",
+  "box": [
+   232.9,
+   300,
+   400.2,
+   788.9
+  ]
+ },
+ {
+  "id": "abito-f4-04",
+  "cat": "abito",
+  "name": "Tuta azzurra a fiori",
+  "src": "assets/clothes/fogli/f4-04.webp",
+  "box": [
+   322.1,
+   300,
+   221.9,
+   756.7
+  ]
+ },
+ {
+  "id": "abito-f4-05",
+  "cat": "abito",
+  "name": "Costume e copricostume",
+  "src": "assets/clothes/fogli/f4-05.webp",
+  "box": [
+   231.6,
+   300,
+   402.9,
+   639.2
+  ]
+ },
+ {
+  "id": "scarpe-f4-05-scarpe",
+  "cat": "scarpe",
+  "name": "Infradito rosa",
+  "src": "assets/clothes/fogli/f4-05-scarpe.webp",
+  "box": [
+   346.3,
+   1073.0,
+   173.4,
+   79.0
+  ]
+ },
+ {
+  "id": "abito-f4-06",
+  "cat": "abito",
+  "name": "Camicetta ricamata e gonna jeans",
+  "src": "assets/clothes/fogli/f4-06.webp",
+  "box": [
+   264.0,
+   296,
+   338.0,
+   550.2
+  ]
+ },
+ {
+  "id": "abito-f4-07",
+  "cat": "abito",
+  "name": "Abito giallo a balze",
+  "src": "assets/clothes/fogli/f4-07.webp",
+  "box": [
+   187.4,
+   296,
+   491.2,
+   786.5
+  ]
+ },
+ {
+  "id": "abito-f4-08",
+  "cat": "abito",
+  "name": "Maglietta gialla e shorts",
+  "src": "assets/clothes/fogli/f4-08.webp",
+  "box": [
+   283.0,
+   300,
+   300.0,
+   469.2
+  ]
+ },
+ {
+  "id": "scarpe-f4-08-scarpe",
+  "cat": "scarpe",
+  "name": "Sneakers di tela bianche",
+  "src": "assets/clothes/fogli/f4-08-scarpe.webp",
+  "box": [
+   343.0,
+   1062.0,
+   180.0,
+   90.0
+  ]
+ },
+ {
+  "id": "abito-f4-09",
+  "cat": "abito",
+  "name": "Tutina tropicale",
+  "src": "assets/clothes/fogli/f4-09.webp",
+  "box": [
+   293.7,
+   300,
+   278.7,
+   452.5
+  ]
+ },
+ {
+  "id": "abito-f4-10",
+  "cat": "abito",
+  "name": "Completo a righe",
+  "src": "assets/clothes/fogli/f4-10.webp",
+  "box": [
+   268.9,
+   290,
+   328.2,
+   510.9
+  ]
+ },
+ {
+  "id": "scarpe-f4-10-scarpe",
+  "cat": "scarpe",
+  "name": "Scarpe di tela",
+  "src": "assets/clothes/fogli/f4-10-scarpe.webp",
+  "box": [
+   331.3,
+   1050.3,
+   203.4,
+   101.7
+  ]
  }
 ]

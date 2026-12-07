@@ -42,12 +42,22 @@ FIT = {
 }
 SHOES_BOTTOM = 1152
 
+# Fogli dove in un riquadro c'e' un capo diverso dal solito (sostituisce FIT per quel riquadro)
+SHEET_FIT = {
+    (4, 3): dict(s=2.3, top=300),   # abito lungo con collo all'americana
+    (4, 4): dict(s=2.1, top=300),   # tuta lunga senza stivali
+    (4, 5): dict(s=2.55, top=300),  # costume e copricostume
+}
+
 # Linguette attaccate a parti bianche o chiare, che il filtro automatico non riconosce:
 # rettangoli (coordinate del foglio) dove la carta bianca/grigia viene tolta a mano.
 MANUAL_TABS = {
     (2, 6): [(330, 564, 354, 586)],
     (3, 4): [(684, 150, 705, 172)],
     (3, 7): [(630, 474, 657, 494), (702, 474, 725, 494)],
+    (4, 2): [(326, 46, 354, 72), (402, 46, 428, 72), (313, 159, 337, 183), (412, 159, 441, 183)],
+    (4, 6): [(360, 462, 390, 492), (434, 462, 464, 492), (354, 565, 377, 591), (457, 565, 481, 591)],
+    (4, 10): [(677, 873, 711, 898), (753, 873, 786, 898)],
 }
 
 # Nomi dei capi: (nome completo, nome di scarpe/calze se disegnate a parte)
@@ -71,6 +81,13 @@ SHEETS = {
         5: ("Maglione e jeans strappati", "Sneakers alte bianche"), 6: ("Cardigan e gonna a quadri", "Calze grigie"),
         7: ("Abito da principessa lilla", None), 8: ("Tuta beige", "Sandali con zeppa"),
         9: ("Tailleur beige", None), 10: ("Pigiama con la luna", None),
+    },
+    4: {
+        1: ("Abito turchese a fiori", None), 2: ("Top limoni e shorts corallo", "Sandali gialli"),
+        3: ("Abito lungo verde menta", None), 4: ("Tuta azzurra a fiori", None),
+        5: ("Costume e copricostume", "Infradito rosa"), 6: ("Camicetta ricamata e gonna jeans", None),
+        7: ("Abito giallo a balze", None), 8: ("Maglietta gialla e shorts", "Sneakers di tela bianche"),
+        9: ("Tutina tropicale", None), 10: ("Completo a righe", "Scarpe di tela"),
     },
 }
 
@@ -203,11 +220,11 @@ def main():
             a = Image.fromarray(alpha_small).resize(big.size, Image.LANCZOS)
             big.putalpha(a.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.2)))
             outfit_name, shoes_name = names[k]
-            fit = FIT[k]
+            fit = SHEET_FIT.get((sheet_no, k), FIT[k])
             cut = split_row(alpha_small) if shoes_name else None
             base = f"f{sheet_no}-{k:02d}"
             if cut is None:
-                kind = "whole_bottom" if "bottom" in fit or (k == 5) else "top"
+                kind = "whole_bottom" if "bottom" in fit or "bottom_if_whole" in fit else "top"
                 if shoes_name:
                     print(f"  attenzione: foglio {sheet_no} riquadro {k}: scarpe attaccate, restano nel completo")
                 p = save_piece(big, (0, crop.height), outfit_name, base, "abito", fit, kind, items)
@@ -216,7 +233,7 @@ def main():
                 debug_parts.append(save_piece(big, (0, cut), outfit_name, base, "abito", fit, "top", items))
                 debug_parts.append(save_piece(big, (cut, crop.height), shoes_name, base + "-scarpe", "scarpe", fit, "shoes", items))
             # i completi con stivali/scarpe attaccati sostituiscono le scarpe
-            if cut is None and (k == 4 or shoes_name):
+            if cut is None and ("bottom" in fit or shoes_name):
                 items[-1]["covers"] = ["scarpe"]
     with open(f"{OUT_DIR}/fogli.json", "w") as f:
         json.dump(items, f, ensure_ascii=False, indent=1)

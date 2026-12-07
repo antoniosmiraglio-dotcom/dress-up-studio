@@ -1,0 +1,17 @@
+{
+  "name": "Dress Up Studio",
+  "short_name": "Dress Up",
+  "description": "Abbina vestiti alle modelle e salva il look come foto.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff4f8",
+  "theme_color": "#ff6b9a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

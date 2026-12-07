@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="430" viewBox="264 280 338 430"><defs></defs>
+<path d="M433,346 L408,300 L360,294 L332,308 L316,344 L302,440 L290,500 L274,616 L318,624 L330,530 L344,480 L356,436 L360,470 L348,520 L332,562 L322,616 L433,622 L544,616 L534,562 L518,520 L506,470 L510,436 L522,480 L536,530 L548,624 L592,616 L576,500 L564,440 L550,344 L534,308 L506,294 L458,300 Z" fill="#5b8def" stroke="#00000045" stroke-width="3" stroke-linejoin="round"/>
+<rect x="320" y="600" width="226" height="30" rx="12" fill="#ffcf4d"/>
+<rect x="270" y="604" width="52" height="26" rx="10" fill="#ffcf4d"/><g transform="translate(866,0) scale(-1,1)"><rect x="270" y="604" width="52" height="26" rx="10" fill="#ffcf4d"/></g>
+<path d="M404,302 Q433,368 462,302 Q456,288 433,288 Q410,288 404,302 Z" fill="#ffcf4d"/>
+<line x1="422" y1="360" x2="418" y2="430" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<line x1="444" y1="360" x2="448" y2="430" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M372,524 L494,524 L510,598 L356,598 Z" fill="#00000022"/>
+<path d="M433,446 l12,26 l28,3 l-21,19 l7,28 l-26,-15 l-26,15 l7,-28 l-21,-19 l28,-3 z" fill="#fff4a8"/></svg>

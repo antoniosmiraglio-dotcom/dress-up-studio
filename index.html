@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ff6b9a">
+  <meta name="description" content="Gioco di moda: abbina vestiti alle modelle e salva il look come foto.">
+  <title>Dress Up Studio</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Dress Up Studio</h1>
+    <div class="actions">
+      <button id="btn-install" class="btn ghost" hidden title="Installa l’app">📲<span class="lbl"> Installa</span></button>
+      <button id="btn-random" class="btn ghost" title="Look a caso">🎲</button>
+      <button id="btn-clear" class="btn ghost" title="Togli tutti i vestiti">🧺</button>
+      <button id="btn-save" class="btn primary" title="Salva il look come foto">💾<span class="lbl"> Salva foto</span></button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="stage-wrap">
+      <div id="stage" class="stage" aria-label="La modella con il look scelto"></div>
+    </section>
+
+    <section class="panel">
+      <nav id="tabs" class="tabs" role="tablist"></nav>
+      <div id="tools" class="tools"></div>
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <input id="file-input" type="file" accept="image/*" multiple hidden>
+
+  <dialog id="save-dialog" class="sheet">
+    <h2>Il tuo look è pronto!</h2>
+    <img id="save-preview" alt="Anteprima del look">
+    <div class="sheet-actions">
+      <a id="save-download" class="btn primary" download>⬇️ Salva sul telefono</a>
+      <button id="save-share" class="btn" hidden>📤 Condividi</button>
+      <button id="save-close" class="btn ghost">Chiudi</button>
+    </div>
+    <p class="hint">La foto finisce nella cartella <b>Download</b>. Con “Condividi” puoi metterla direttamente in Galleria o Google Foto.</p>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

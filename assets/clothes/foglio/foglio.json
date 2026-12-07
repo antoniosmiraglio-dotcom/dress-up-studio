@@ -1,0 +1,152 @@
+[
+ {
+  "id": "abito-fiori-blu",
+  "cat": "abito",
+  "name": "Abito a fiori blu",
+  "src": "assets/clothes/foglio/fiori-blu.webp",
+  "box": [
+   203.7,
+   231.2,
+   460.1,
+   708.1
+  ]
+ },
+ {
+  "id": "abito-righe-jeans",
+  "cat": "abito",
+  "name": "Righe e jeans",
+  "src": "assets/clothes/foglio/righe-jeans.webp",
+  "box": [
+   283.8,
+   233.6,
+   302.4,
+   821.6
+  ]
+ },
+ {
+  "id": "abito-sera-viola",
+  "cat": "abito",
+  "name": "Abito da sera viola",
+  "src": "assets/clothes/foglio/sera-viola.webp",
+  "box": [
+   182.3,
+   350.9,
+   502.3,
+   882.8
+  ]
+ },
+ {
+  "id": "abito-parka",
+  "cat": "abito",
+  "name": "Parka e jeans",
+  "src": "assets/clothes/foglio/parka.webp",
+  "box": [
+   264.9,
+   224.4,
+   340.6,
+   925.6
+  ],
+  "covers": [
+   "scarpe"
+  ]
+ },
+ {
+  "id": "abito-felpa-leggings",
+  "cat": "abito",
+  "name": "Felpa e leggings",
+  "src": "assets/clothes/foglio/felpa-leggings.webp",
+  "box": [
+   209.5,
+   249.0,
+   449.6,
+   901.0
+  ],
+  "covers": [
+   "scarpe"
+  ]
+ },
+ {
+  "id": "abito-divisa",
+  "cat": "abito",
+  "name": "Divisa scolastica",
+  "src": "assets/clothes/foglio/divisa.webp",
+  "box": [
+   258.3,
+   255.0,
+   351.1,
+   537.1
+  ]
+ },
+ {
+  "id": "scarpe-calzettoni",
+  "cat": "scarpe",
+  "name": "Calzettoni blu",
+  "src": "assets/clothes/foglio/calzettoni.webp",
+  "box": [
+   350.0,
+   920.2,
+   165.9,
+   231.8
+  ]
+ },
+ {
+  "id": "abito-principessa-rosa",
+  "cat": "abito",
+  "name": "Abito da principessa",
+  "src": "assets/clothes/foglio/principessa-rosa.webp",
+  "box": [
+   107.5,
+   239.6,
+   651.0,
+   818.6
+  ]
+ },
+ {
+  "id": "abito-salopette",
+  "cat": "abito",
+  "name": "Salopette",
+  "src": "assets/clothes/foglio/salopette.webp",
+  "box": [
+   288.8,
+   260.0,
+   292.5,
+   470.8
+  ]
+ },
+ {
+  "id": "scarpe-sneakers-bianche",
+  "cat": "scarpe",
+  "name": "Sneakers bianche",
+  "src": "assets/clothes/foglio/sneakers-bianche.webp",
+  "box": [
+   353.1,
+   1071.0,
+   159.8,
+   81.0
+  ]
+ },
+ {
+  "id": "abito-tailleur",
+  "cat": "abito",
+  "name": "Tailleur blu",
+  "src": "assets/clothes/foglio/tailleur.webp",
+  "box": [
+   255.9,
+   264.8,
+   354.2,
+   596.2
+  ]
+ },
+ {
+  "id": "abito-pigiama",
+  "cat": "abito",
+  "name": "Pigiama",
+  "src": "assets/clothes/foglio/pigiama.webp",
+  "box": [
+   250.3,
+   251.1,
+   367.0,
+   838.2
+  ]
+ }
+]

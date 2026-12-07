@@ -1,5 +1,9 @@
 // File generato da tools/gen_assets.py
 export const CATALOG = {
+ "stage": [
+  848,
+  1264
+ ],
  "slots": {
   "testa": [
    276,
@@ -82,204 +86,48 @@ export const CATALOG = {
  ],
  "items": [
   {
-   "id": "top-tshirt-rosa",
-   "cat": "top",
-   "name": "T-shirt rosa",
-   "src": "assets/clothes/top/tshirt-rosa.svg"
-  },
-  {
-   "id": "top-tshirt-menta",
-   "cat": "top",
-   "name": "T-shirt menta",
-   "src": "assets/clothes/top/tshirt-menta.svg"
-  },
-  {
-   "id": "top-camicetta",
-   "cat": "top",
-   "name": "Camicetta a pois",
-   "src": "assets/clothes/top/camicetta.svg"
-  },
-  {
-   "id": "top-felpa",
-   "cat": "top",
-   "name": "Felpa stella",
-   "src": "assets/clothes/top/felpa.svg"
-  },
-  {
-   "id": "top-crop-top",
-   "cat": "top",
-   "name": "Top corto",
-   "src": "assets/clothes/top/crop-top.svg"
-  },
-  {
-   "id": "sotto-jeans",
-   "cat": "sotto",
-   "name": "Jeans",
-   "src": "assets/clothes/sotto/jeans.svg"
-  },
-  {
-   "id": "sotto-pantaloni-bianchi",
-   "cat": "sotto",
-   "name": "Pantaloni bianchi",
-   "src": "assets/clothes/sotto/pantaloni-bianchi.svg"
-  },
-  {
-   "id": "sotto-gonna-plisse",
-   "cat": "sotto",
-   "name": "Gonna plissé",
-   "src": "assets/clothes/sotto/gonna-plisse.svg"
-  },
-  {
-   "id": "sotto-gonna-blu",
-   "cat": "sotto",
-   "name": "Gonna blu",
-   "src": "assets/clothes/sotto/gonna-blu.svg"
-  },
-  {
-   "id": "sotto-shorts",
-   "cat": "sotto",
-   "name": "Shorts",
-   "src": "assets/clothes/sotto/shorts.svg"
-  },
-  {
-   "id": "sotto-tutu",
-   "cat": "sotto",
-   "name": "Tutù",
-   "src": "assets/clothes/sotto/tutu.svg"
-  },
-  {
-   "id": "abito-principessa",
-   "cat": "abito",
-   "name": "Abito principessa",
-   "src": "assets/clothes/abito/principessa.svg"
-  },
-  {
-   "id": "abito-estivo",
-   "cat": "abito",
-   "name": "Abito a fiori",
-   "src": "assets/clothes/abito/estivo.svg"
-  },
-  {
-   "id": "abito-gala",
-   "cat": "abito",
-   "name": "Abito da gala",
-   "src": "assets/clothes/abito/gala.svg"
-  },
-  {
-   "id": "abito-gala-rosso",
-   "cat": "abito",
-   "name": "Abito rosso",
-   "src": "assets/clothes/abito/gala-rosso.svg"
-  },
-  {
-   "id": "scarpe-sneakers",
-   "cat": "scarpe",
-   "name": "Sneakers",
-   "src": "assets/clothes/scarpe/sneakers.svg"
-  },
-  {
-   "id": "scarpe-tacchi",
-   "cat": "scarpe",
-   "name": "Sandali rossi",
-   "src": "assets/clothes/scarpe/tacchi.svg"
-  },
-  {
-   "id": "scarpe-ballerine",
-   "cat": "scarpe",
-   "name": "Ballerine",
-   "src": "assets/clothes/scarpe/ballerine.svg"
-  },
-  {
-   "id": "scarpe-stivali",
-   "cat": "scarpe",
-   "name": "Stivali",
-   "src": "assets/clothes/scarpe/stivali.svg"
-  },
-  {
-   "id": "testa-cappello",
-   "cat": "testa",
-   "name": "Cappello estivo",
-   "src": "assets/clothes/testa/cappello.svg"
-  },
-  {
-   "id": "testa-coroncina",
-   "cat": "testa",
-   "name": "Coroncina",
-   "src": "assets/clothes/testa/coroncina.svg"
-  },
-  {
-   "id": "testa-basco",
-   "cat": "testa",
-   "name": "Basco",
-   "src": "assets/clothes/testa/basco.svg"
-  },
-  {
-   "id": "testa-cerchietto",
-   "cat": "testa",
-   "name": "Cerchietto",
-   "src": "assets/clothes/testa/cerchietto.svg"
-  },
-  {
-   "id": "borsa-borsetta",
-   "cat": "borsa",
-   "name": "Borsetta",
-   "src": "assets/clothes/borsa/borsetta.svg"
-  },
-  {
-   "id": "borsa-borsa-cuore",
-   "cat": "borsa",
-   "name": "Borsa cuore",
-   "src": "assets/clothes/borsa/borsa-cuore.svg"
-  },
-  {
-   "id": "borsa-zainetto",
-   "cat": "borsa",
-   "name": "Zainetto",
-   "src": "assets/clothes/borsa/zainetto.svg"
-  },
-  {
-   "id": "abito-fiori-blu",
+   "id": "abito-f1-01",
    "cat": "abito",
    "name": "Abito a fiori blu",
-   "src": "assets/clothes/foglio/fiori-blu.webp",
+   "src": "assets/clothes/fogli/f1-01.webp",
    "box": [
-    203.7,
-    231.2,
+    203.0,
+    300,
     460.1,
     708.1
    ]
   },
   {
-   "id": "abito-righe-jeans",
+   "id": "abito-f1-02",
    "cat": "abito",
    "name": "Righe e jeans",
-   "src": "assets/clothes/foglio/righe-jeans.webp",
+   "src": "assets/clothes/fogli/f1-02.webp",
    "box": [
-    283.8,
-    233.6,
+    281.8,
+    296,
     302.4,
     821.6
    ]
   },
   {
-   "id": "abito-sera-viola",
+   "id": "abito-f1-03",
    "cat": "abito",
    "name": "Abito da sera viola",
-   "src": "assets/clothes/foglio/sera-viola.webp",
+   "src": "assets/clothes/fogli/f1-03.webp",
    "box": [
-    182.3,
-    350.9,
+    181.8,
+    372,
     502.3,
     882.8
    ]
   },
   {
-   "id": "abito-parka",
+   "id": "abito-f1-04",
    "cat": "abito",
    "name": "Parka e jeans",
-   "src": "assets/clothes/foglio/parka.webp",
+   "src": "assets/clothes/fogli/f1-04.webp",
    "box": [
-    264.9,
+    262.7,
     224.4,
     340.6,
     925.6
@@ -289,107 +137,433 @@ export const CATALOG = {
    ]
   },
   {
-   "id": "abito-felpa-leggings",
+   "id": "abito-f1-05",
    "cat": "abito",
    "name": "Felpa e leggings",
-   "src": "assets/clothes/foglio/felpa-leggings.webp",
+   "src": "assets/clothes/fogli/f1-05.webp",
    "box": [
-    209.5,
+    208.2,
     249.0,
     449.6,
     901.0
+   ]
+  },
+  {
+   "id": "abito-f1-06",
+   "cat": "abito",
+   "name": "Divisa scolastica",
+   "src": "assets/clothes/fogli/f1-06.webp",
+   "box": [
+    257.5,
+    296,
+    351.1,
+    537.1
+   ]
+  },
+  {
+   "id": "scarpe-f1-06-scarpe",
+   "cat": "scarpe",
+   "name": "Calzettoni blu",
+   "src": "assets/clothes/fogli/f1-06-scarpe.webp",
+   "box": [
+    343.9,
+    903.1,
+    178.2,
+    248.9
+   ]
+  },
+  {
+   "id": "abito-f1-07",
+   "cat": "abito",
+   "name": "Abito da principessa",
+   "src": "assets/clothes/fogli/f1-07.webp",
+   "box": [
+    107.5,
+    296,
+    651.0,
+    818.6
+   ]
+  },
+  {
+   "id": "abito-f1-08",
+   "cat": "abito",
+   "name": "Salopette",
+   "src": "assets/clothes/fogli/f1-08.webp",
+   "box": [
+    286.8,
+    300,
+    292.5,
+    470.8
+   ]
+  },
+  {
+   "id": "scarpe-f1-08-scarpe",
+   "cat": "scarpe",
+   "name": "Sneakers bianche",
+   "src": "assets/clothes/fogli/f1-08-scarpe.webp",
+   "box": [
+    344.2,
+    1062.0,
+    177.5,
+    90.0
+   ]
+  },
+  {
+   "id": "abito-f1-09",
+   "cat": "abito",
+   "name": "Tailleur blu",
+   "src": "assets/clothes/fogli/f1-09.webp",
+   "box": [
+    255.9,
+    300,
+    354.2,
+    596.2
+   ]
+  },
+  {
+   "id": "abito-f1-10",
+   "cat": "abito",
+   "name": "Pigiama",
+   "src": "assets/clothes/fogli/f1-10.webp",
+   "box": [
+    249.5,
+    290,
+    367.0,
+    838.2
+   ]
+  },
+  {
+   "id": "abito-f2-01",
+   "cat": "abito",
+   "name": "Abito giallo a pois",
+   "src": "assets/clothes/fogli/f2-01.webp",
+   "box": [
+    201.9,
+    300,
+    462.2,
+    708.8
+   ]
+  },
+  {
+   "id": "abito-f2-02",
+   "cat": "abito",
+   "name": "Maglietta verde e shorts",
+   "src": "assets/clothes/fogli/f2-02.webp",
+   "box": [
+    278.2,
+    296,
+    309.6,
+    463.2
+   ]
+  },
+  {
+   "id": "scarpe-f2-02-scarpe",
+   "cat": "scarpe",
+   "name": "Sandali",
+   "src": "assets/clothes/fogli/f2-02-scarpe.webp",
+   "box": [
+    347.8,
+    1063.2,
+    170.4,
+    88.8
+   ]
+  },
+  {
+   "id": "abito-f2-03",
+   "cat": "abito",
+   "name": "Abito da sera verde",
+   "src": "assets/clothes/fogli/f2-03.webp",
+   "box": [
+    181.4,
+    372,
+    503.2,
+    885.5
+   ]
+  },
+  {
+   "id": "abito-f2-04",
+   "cat": "abito",
+   "name": "Trench e leggings",
+   "src": "assets/clothes/fogli/f2-04.webp",
+   "box": [
+    250.1,
+    240.9,
+    365.7,
+    909.1
    ],
    "covers": [
     "scarpe"
    ]
   },
   {
-   "id": "abito-divisa",
+   "id": "abito-f2-05",
    "cat": "abito",
-   "name": "Divisa scolastica",
-   "src": "assets/clothes/foglio/divisa.webp",
+   "name": "Felpa rosa e pantaloni tuta",
+   "src": "assets/clothes/fogli/f2-05.webp",
    "box": [
-    258.3,
-    255.0,
-    351.1,
-    537.1
+    215.4,
+    270,
+    435.2,
+    798.1
    ]
   },
   {
-   "id": "scarpe-calzettoni",
+   "id": "scarpe-f2-05-scarpe",
    "cat": "scarpe",
-   "name": "Calzettoni blu",
-   "src": "assets/clothes/foglio/calzettoni.webp",
+   "name": "Sneakers rosa",
+   "src": "assets/clothes/fogli/f2-05-scarpe.webp",
    "box": [
-    350.0,
-    920.2,
-    165.9,
-    231.8
+    344.6,
+    1062.8,
+    176.8,
+    89.2
    ]
   },
   {
-   "id": "abito-principessa-rosa",
+   "id": "abito-f2-06",
    "cat": "abito",
-   "name": "Abito da principessa",
-   "src": "assets/clothes/foglio/principessa-rosa.webp",
+   "name": "Divisa bordeaux",
+   "src": "assets/clothes/fogli/f2-06.webp",
+   "box": [
+    248.7,
+    296,
+    368.5,
+    544.1
+   ]
+  },
+  {
+   "id": "scarpe-f2-06-scarpe",
+   "cat": "scarpe",
+   "name": "Calzettoni neri",
+   "src": "assets/clothes/fogli/f2-06-scarpe.webp",
+   "box": [
+    343.9,
+    887.4,
+    178.2,
+    264.6
+   ]
+  },
+  {
+   "id": "abito-f2-07",
+   "cat": "abito",
+   "name": "Abito da principessa azzurro",
+   "src": "assets/clothes/fogli/f2-07.webp",
    "box": [
     107.5,
-    239.6,
+    296,
     651.0,
-    818.6
+    819.4
    ]
   },
   {
-   "id": "abito-salopette",
+   "id": "abito-f2-08",
    "cat": "abito",
-   "name": "Salopette",
-   "src": "assets/clothes/foglio/salopette.webp",
+   "name": "Salopette e righe",
+   "src": "assets/clothes/fogli/f2-08.webp",
    "box": [
-    288.8,
-    260.0,
+    286.8,
+    300,
     292.5,
-    470.8
+    471.7
    ]
   },
   {
-   "id": "scarpe-sneakers-bianche",
+   "id": "scarpe-f2-08-scarpe",
    "cat": "scarpe",
-   "name": "Sneakers bianche",
-   "src": "assets/clothes/foglio/sneakers-bianche.webp",
+   "name": "Scarpe da ginnastica rosa",
+   "src": "assets/clothes/fogli/f2-08-scarpe.webp",
    "box": [
-    353.1,
-    1071.0,
-    159.8,
-    81.0
+    345.1,
+    1063.7,
+    175.8,
+    88.3
    ]
   },
   {
-   "id": "abito-tailleur",
+   "id": "abito-f2-09",
    "cat": "abito",
-   "name": "Tailleur blu",
-   "src": "assets/clothes/foglio/tailleur.webp",
+   "name": "Tailleur bordeaux",
+   "src": "assets/clothes/fogli/f2-09.webp",
    "box": [
-    255.9,
-    264.8,
-    354.2,
-    596.2
+    239.8,
+    300,
+    386.5,
+    747.3
    ]
   },
   {
-   "id": "abito-pigiama",
+   "id": "abito-f2-10",
    "cat": "abito",
-   "name": "Pigiama",
-   "src": "assets/clothes/foglio/pigiama.webp",
+   "name": "Pigiama a cuori",
+   "src": "assets/clothes/fogli/f2-10.webp",
    "box": [
-    250.3,
-    251.1,
-    367.0,
-    838.2
+    247.0,
+    290,
+    372.0,
+    840.7
+   ]
+  },
+  {
+   "id": "abito-f3-01",
+   "cat": "abito",
+   "name": "Abito corallo a fiori",
+   "src": "assets/clothes/fogli/f3-01.webp",
+   "box": [
+    201.9,
+    300,
+    462.2,
+    707.4
+   ]
+  },
+  {
+   "id": "abito-f3-02",
+   "cat": "abito",
+   "name": "Maglietta e shorts neri",
+   "src": "assets/clothes/fogli/f3-02.webp",
+   "box": [
+    278.2,
+    296,
+    309.6,
+    463.2
+   ]
+  },
+  {
+   "id": "scarpe-f3-02-scarpe",
+   "cat": "scarpe",
+   "name": "Sandali neri",
+   "src": "assets/clothes/fogli/f3-02-scarpe.webp",
+   "box": [
+    344.2,
+    1065.6,
+    177.6,
+    86.4
+   ]
+  },
+  {
+   "id": "abito-f3-03",
+   "cat": "abito",
+   "name": "Abito da sera blu",
+   "src": "assets/clothes/fogli/f3-03.webp",
+   "box": [
+    210.2,
+    372,
+    445.5,
+    888.2
+   ]
+  },
+  {
+   "id": "abito-f3-04",
+   "cat": "abito",
+   "name": "Giacca scozzese e jeans",
+   "src": "assets/clothes/fogli/f3-04.webp",
+   "box": [
+    251.0,
+    235.7,
+    364.0,
+    914.3
+   ],
+   "covers": [
+    "scarpe"
+   ]
+  },
+  {
+   "id": "abito-f3-05",
+   "cat": "abito",
+   "name": "Maglione e jeans strappati",
+   "src": "assets/clothes/fogli/f3-05.webp",
+   "box": [
+    208.2,
+    242.2,
+    449.6,
+    907.8
+   ],
+   "covers": [
+    "scarpe"
+   ]
+  },
+  {
+   "id": "abito-f3-06",
+   "cat": "abito",
+   "name": "Cardigan e gonna a quadri",
+   "src": "assets/clothes/fogli/f3-06.webp",
+   "box": [
+    221.7,
+    296,
+    422.7,
+    510.0
+   ]
+  },
+  {
+   "id": "scarpe-f3-06-scarpe",
+   "cat": "scarpe",
+   "name": "Calze grigie",
+   "src": "assets/clothes/fogli/f3-06-scarpe.webp",
+   "box": [
+    342.6,
+    782.6,
+    180.8,
+    369.4
+   ]
+  },
+  {
+   "id": "abito-f3-07",
+   "cat": "abito",
+   "name": "Abito da principessa lilla",
+   "src": "assets/clothes/fogli/f3-07.webp",
+   "box": [
+    107.5,
+    296,
+    651.0,
+    810.8
+   ]
+  },
+  {
+   "id": "abito-f3-08",
+   "cat": "abito",
+   "name": "Tuta beige",
+   "src": "assets/clothes/fogli/f3-08.webp",
+   "box": [
+    295.9,
+    300,
+    274.2,
+    675.0
+   ]
+  },
+  {
+   "id": "scarpe-f3-08-scarpe",
+   "cat": "scarpe",
+   "name": "Sandali con zeppa",
+   "src": "assets/clothes/fogli/f3-08-scarpe.webp",
+   "box": [
+    314.2,
+    1032.0,
+    237.5,
+    120.0
+   ]
+  },
+  {
+   "id": "abito-f3-09",
+   "cat": "abito",
+   "name": "Tailleur beige",
+   "src": "assets/clothes/fogli/f3-09.webp",
+   "box": [
+    259.6,
+    300,
+    346.9,
+    752.4
+   ]
+  },
+  {
+   "id": "abito-f3-10",
+   "cat": "abito",
+   "name": "Pigiama con la luna",
+   "src": "assets/clothes/fogli/f3-10.webp",
+   "box": [
+    245.8,
+    290,
+    374.5,
+    834.9
    ]
   }
- ],
- "stage": [
-  848,
-  1264
  ]
 };

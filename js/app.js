@@ -314,7 +314,7 @@ function endTileDrag(e) {
   stage.classList.remove('drop-here');
   document.body.classList.remove('dragging');
   if (!d.ghost) {
-    if (e.type === 'pointerup') toast('Tieni premuto e trascina il vestito sulla modella 👆');
+    if (e.type === 'pointerup') toast('Trascina il vestito sulla modella 👆');
     return;
   }
   d.ghost.remove();

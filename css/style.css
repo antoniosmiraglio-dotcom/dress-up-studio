@@ -418,3 +418,60 @@ body.dragging, body.dragging * { cursor: grabbing !important; }
   .topbar h1 { font-size: 1rem; }
   #btn-save .lbl { display: none; }
 }
+
+/* ------------------------------------------------------------ intro */
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f6d9ec;
+  cursor: pointer;
+  overflow: hidden;
+  transition: opacity .45s ease, transform .45s ease;
+}
+.intro.hide { opacity: 0; transform: scale(1.06); pointer-events: none; }
+.intro-bg {
+  position: absolute;
+  inset: -40px;
+  background: url("../assets/intro.webp") center / cover no-repeat;
+  filter: blur(18px) saturate(1.1);
+  opacity: .75;
+}
+.intro-img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: intro-in .7s ease-out both;
+}
+.intro-cta {
+  position: relative;
+  display: none;
+  margin: 18px 0 calc(28px + env(safe-area-inset-bottom));
+  padding: 14px 28px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pink), var(--lilac));
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.15rem;
+  box-shadow: 0 6px 18px #c86bfa66;
+  animation: intro-pulse 1.4s ease-in-out infinite;
+}
+@keyframes intro-in { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes intro-pulse { 50% { transform: scale(1.06); } }
+/* telefono in verticale: l'immagine e' orizzontale, quindi si vede piu' piccola
+   e sotto compare un pulsante grande */
+@media (orientation: portrait) {
+  .intro-img {
+    height: auto;
+    max-height: 70dvh;
+    aspect-ratio: 1040 / 756;   /* ritaglio sul titolo e sulle bambole */
+    object-fit: cover;
+    object-position: 80% 50%;
+  }
+  .intro-cta { display: inline-block; }
+}

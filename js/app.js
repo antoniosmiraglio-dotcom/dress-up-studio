@@ -619,8 +619,23 @@ window.addEventListener('appinstalled', () => {
   toast('App installata! La trovi tra le app del telefono');
 });
 
+// ------------------------------------------------------------------ intro
+function setupIntro() {
+  const intro = $('#intro');
+  if (!intro) return;
+  const enter = () => {
+    if (intro.classList.contains('hide')) return;
+    intro.classList.add('hide');
+    setTimeout(() => intro.remove(), 500);
+  };
+  intro.addEventListener('click', enter);
+  intro.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); enter(); } });
+  intro.focus();
+}
+
 // ------------------------------------------------------------------ avvio
 async function init() {
+  setupIntro();
   $('#btn-save').onclick = () => { select(null); saveLook(); };
   $('#btn-random').onclick = randomLook;
   $('#btn-clear').onclick = () => { state.layers = []; selectedUid = null; update(); };

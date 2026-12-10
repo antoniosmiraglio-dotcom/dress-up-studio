@@ -5,15 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ff6b9a">
   <meta name="description" content="Gioco di moda: abbina vestiti alle modelle e salva il look come foto.">
-  <title>Dress Up Studio</title>
+  <title>Fashion Dolls</title>
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" as="image" href="assets/intro.webp">
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div id="intro" class="intro" role="button" tabindex="0" aria-label="Fashion Dolls: tocca per giocare">
+    <div class="intro-bg"></div>
+    <img class="intro-img" src="assets/intro.webp" alt="Fashion Dolls - Crea e vesti le tue bambole!">
+    <span class="intro-cta">▶ Tocca per giocare</span>
+  </div>
   <header class="topbar">
-    <h1>Dress Up Studio</h1>
+    <h1>Fashion Dolls</h1>
     <div class="actions">
       <button id="btn-install" class="btn ghost" hidden title="Installa l’app">📲<span class="lbl"> Installa</span></button>
       <button id="btn-random" class="btn ghost" title="Look a caso">🎲</button>

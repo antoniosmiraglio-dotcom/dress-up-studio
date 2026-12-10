@@ -1,7 +1,7 @@
 {
-  "name": "Dress Up Studio",
-  "short_name": "Dress Up",
-  "description": "Abbina vestiti alle modelle e salva il look come foto.",
+  "name": "Fashion Dolls",
+  "short_name": "Fashion Dolls",
+  "description": "Crea e vesti le tue bambole e salva il look come foto.",
   "lang": "it",
   "start_url": "./index.html",
   "scope": "./",

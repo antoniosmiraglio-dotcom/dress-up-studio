@@ -1,10 +1,11 @@
-# Dress Up Studio
+# Fashion Dolls (Dress Up Studio)
 
 Web app installabile (PWA) per telefono e tablet Android: si sceglie una modella, si toccano i vestiti
 che si agganciano in posizioni fisse, e si salva il look come foto JPG sul dispositivo.
 
 ## Cosa c'è dentro
 
+- **Intro**: all'apertura compare la schermata “Fashion Dolls” (`assets/intro.webp`); toccandola si entra nel gioco.
 - **8 modelle native** (`assets/models/`), con lo sfondo bianco già tolto e tutte allineate alla stessa scala
   (testa a y=72, piedi a y=1140 in un riquadro 848×1264).
 - **39 vestiti nativi** ritagliati da 3 fogli (`tools/fogli/`): 30 abiti e completi, più scarpe e calze
